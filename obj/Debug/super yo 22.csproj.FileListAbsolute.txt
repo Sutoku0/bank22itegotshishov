@@ -1,0 +1,8 @@
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\bin\Debug\super yo 22.exe.config
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\bin\Debug\super yo 22.exe
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\bin\Debug\super yo 22.pdb
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\obj\Debug\super yo 22.csproj.AssemblyReference.cache
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\obj\Debug\super yo 22.csproj.SuggestedBindingRedirects.cache
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\obj\Debug\super yo 22.csproj.CoreCompileInputs.cache
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\obj\Debug\super yo 22.exe
+C:\Users\Public\МДК.01.01 22ИТ Мищенко и Шишов\Супер йоу ме, шд\super yo 22\obj\Debug\super yo 22.pdb
